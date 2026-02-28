@@ -7,8 +7,8 @@ class Sprite:
         self.rect.center = center
 
 
-def render(self, surface)
-    surface.bilt(self.image(self.rect, ))
+    def render(self, surface):
+        surface.bilt(self.image(self.rect, ))
 
 
 
